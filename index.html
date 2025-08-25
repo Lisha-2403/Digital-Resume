@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Lisha C — Resume</title>
+  <style>
+    :root{
+      --bg:#ffffff; --ink:#1f2937; --muted:#6b7280; --accent:#0ea5e9; --chip:#f3f4f6; --border:#e5e7eb;
+      --hpad:22px; --vpad:18px; --radius:16px; --shadow:0 6px 20px rgba(0,0,0,.06);
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0;background:var(--bg);color:var(--ink);font:15px/1.55 system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji","Segoe UI Emoji"}
+    a{color:var(--accent);text-decoration:none}
+    a:hover{text-decoration:underline}
+    .container{max-width:1000px;margin:40px auto;padding:0 20px}
+    header{display:grid;grid-template-columns:1.2fr .8fr;gap:24px;align-items:center;margin-bottom:28px}
+    .name{font-size:34px;letter-spacing:.3px;line-height:1.15;margin:0}
+    .role{color:var(--muted);font-weight:500;margin-top:4px}
+    .contact{display:flex;flex-wrap:wrap;gap:10px;justify-content:flex-end}
+    .pill{background:var(--chip);border:1px solid var(--border);padding:8px 12px;border-radius:999px;font-size:13px}
+    .card{background:#fff;border:1px solid var(--border);border-radius:var(--radius);padding:var(--vpad) var(--hpad);box-shadow:var(--shadow);margin-bottom:16px}
+    h2{font-size:18px;margin:0 0 10px}
+    .grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+    .skills{display:flex;flex-wrap:wrap;gap:10px}
+    .chip{background:var(--chip);border:1px solid var(--border);padding:6px 10px;border-radius:10px;font-size:13px}
+    .edu-item{display:flex;justify-content:space-between;gap:14px;border-left:3px solid var(--accent);padding-left:12px}
+    .muted{color:var(--muted)}
+    .proj{display:grid;grid-template-columns:24px 1fr;gap:12px}
+    .dot{width:10px;height:10px;border-radius:50%;background:var(--accent);margin-top:8px}
+    ul{margin:8px 0 0 20px}
+    li{margin:6px 0}
+    footer{color:var(--muted);text-align:center;margin:24px 0}
+
+    /* Print styles */
+    @media print {
+      body{font-size:12px}
+      .container{max-width:100%;margin:0;padding:0}
+      header{grid-template-columns:1fr 1fr;margin-bottom:10px}
+      .card{box-shadow:none;margin-bottom:10px}
+      .pill,.chip{border-color:#ddd}
+      a{color:#0366d6;text-decoration:none}
+      footer{display:none}
+    }
+
+    /* Small screens */
+    @media (max-width:720px){
+      header{grid-template-columns:1fr;gap:12px}
+      .contact{justify-content:flex-start}
+      .grid{grid-template-columns:1fr}
+    }
+  </style>
+</head>
+<body>
+  <div class="container" role="document">
+    <header>
+      <div>
+        <h1 class="name">LISHA C</h1>
+        <div class="role">Undergraduate • B.C.A. — Technology & Creativity</div>
+      </div>
+      <div class="contact" aria-label="Contact Information">
+        <span class="pill">📍 Yadagondanahalli</span>
+        <a class="pill" href="tel:+918951817408">📞 8951817408</a>
+        <a class="pill" href="mailto:lishac2403@gmail.com">✉️ lishac2403@gmail.com</a>
+        <a class="pill" href="https://github.com/Lisha-2403" target="_blank" rel="noopener">🐙 GitHub: Lisha-2403</a>
+        <a class="pill" href="https://lisha-2403.github.io/DSA-Website/" target="_blank" rel="noopener">🌐 Portfolio: DSA Website</a>
+      </div>
+    </header>
+
+    <section class="card" aria-labelledby="about">
+      <h2 id="about">About Me</h2>
+      <p>Motivated and adaptable undergraduate passionate about technology, creativity, and continuous learning. Strong communication and teamwork skills with a proven ability to take initiative on projects. Seeking opportunities to contribute to innovative solutions while gaining industry exposure.</p>
+    </section>
+
+    <section class="grid">
+      <div class="card" aria-labelledby="education">
+        <h2 id="education">Education</h2>
+        <div class="edu-item">
+          <div>
+            <strong>Bachelor of Computer Applications (B.C.A.)</strong>
+            <div class="muted">New Horizon College, Kasturinagar — CGPA: 9.52</div>
+          </div>
+        </div>
+        <div class="edu-item" style="margin-top:10px">
+          <div>
+            <strong>12 / PUC</strong>
+            <div class="muted">Narayana PU College — Percentage: 82%</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card" aria-labelledby="skills">
+        <h2 id="skills">Skills</h2>
+        <div class="skills" role="list">
+          <span class="chip" role="listitem">C</span>
+          <span class="chip" role="listitem">Python</span>
+          <span class="chip" role="listitem">Java</span>
+          <span class="chip" role="listitem">JavaScript</span>
+          <span class="chip" role="listitem">HTML</span>
+          <span class="chip" role="listitem">CSS</span>
+          <span class="chip" role="listitem">SQLite</span>
+          <span class="chip" role="listitem">Git & GitHub</span>
+          <span class="chip" role="listitem">VS Code</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="card" aria-labelledby="projects">
+      <h2 id="projects">Projects</h2>
+
+      <div class="proj">
+        <div class="dot" aria-hidden="true"></div>
+        <div>
+          <strong>DSA Website — “Data Structures & Algorithms in C”</strong> · <a href="https://lisha-2403.github.io/DSA-Website/" target="_blank" rel="noopener">Live</a>
+          <ul>
+            <li>Educational web platform with an intuitive UI for exploring core DSA topics.</li>
+            <li>Includes Stack, Queue, Linked List, Bubble/Quick/Merge Sorts, Linear & Binary Search.</li>
+            <li>Each topic provides concise explanations and C source code implementations.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="proj">
+        <div class="dot" aria-hidden="true"></div>
+        <div>
+          <strong>To‑Do List Application (Python)</strong>
+          <ul>
+            <li>Beginner‑friendly CLI/GUI app to create, update, and track daily tasks.</li>
+            <li>Emphasis on clean I/O, persistence options, and simple UX.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="proj">
+        <div class="dot" aria-hidden="true"></div>
+        <div>
+          <strong>Canvas Drawing Application (HTML5, CSS, JavaScript)</strong>
+          <ul>
+            <li>Web‑based interactive canvas for freehand drawing and basic pen controls.</li>
+            <li>Demonstrates DOM events, canvas APIs, and state management.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="proj">
+        <div class="dot" aria-hidden="true"></div>
+        <div>
+          <strong>Expense Tracker (Python, SQLite)</strong>
+          <ul>
+            <li>Record and categorize daily expenses with local SQLite storage.</li>
+            <li>Packaged as a standalone executable for systems without Python installed.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="grid">
+      <div class="card" aria-labelledby="achievements">
+        <h2 id="achievements">Achievements</h2>
+        <ul>
+          <li>LEO Club District 317 — Throwball Winners</li>
+          <li>LEO Club District 317 — Carrom Winner</li>
+          <li>Inter‑Department Chess (Girls) — Winner</li>
+          <li>Inter‑Department Throwball (Girls) — Winners</li>
+        </ul>
+      </div>
+
+      <div class="card" aria-labelledby="languages">
+        <h2 id="languages">Languages</h2>
+        <ul>
+          <li>English — Fluent</li>
+          <li>Kannada — Fluent</li>
+          <li>Hindi — Fluent</li>
+          <li>Telugu — Fluent</li>
+        </ul>
+      </div>
+    </section>
+
+    <footer>Last updated: <span id="today"></span> • Tip: Press ⌘/Ctrl+P for a clean print/PDF.</footer>
+  </div>
+
+  <script>
+    document.getElementById('today').textContent = new Date().toLocaleDateString();
+  </script>
+</body>
+</html>
